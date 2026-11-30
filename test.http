@@ -1,0 +1,13 @@
+
+POST http://localhost:8080/api/dishes
+Content-Type: application/json
+
+{
+  "name": "Паста Карбонара",
+  "category": "SECOND_COURSE",
+  "price": 550.0,
+  "weightGrams": 350
+}
+
+### Получение всех блюд
+GET http://localhost:8080/api/dishes
