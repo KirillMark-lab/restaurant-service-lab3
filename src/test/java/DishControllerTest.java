@@ -1,3 +1,5 @@
+package org.example.controller;
+
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.example.Main;
 import org.example.dto.DishRequest;
@@ -25,13 +27,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 @SpringBootTest(classes = Main.class)
 @AutoConfigureMockMvc
 @ActiveProfiles("test")
-@AutoConfigureTestDatabase(replace = AutoConfigureTestDatabase.Replace.ANY) // <-- ВОТ ОНА
-class DishControllerTest {
-
-
-@SpringBootTest(classes = Main.class)
-@AutoConfigureMockMvc
-@ActiveProfiles("test")
+@AutoConfigureTestDatabase(replace = AutoConfigureTestDatabase.Replace.ANY)
 class DishControllerTest {
 
     @Autowired
@@ -66,4 +62,4 @@ class DishControllerTest {
                 .andExpect(status().isCreated())
                 .andExpect(jsonPath("$.name").value("Pizza"));
     }
-}
+} 
